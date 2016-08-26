@@ -1,4 +1,6 @@
 # # Bienvenido# 
 
-## integrantes[Entrega](https://github.com/Valen14/ingSoft/wiki/_new)
-1lucas
+## integrantes
+[Entrega](https://github.com/Valen14/ingSoft/wiki/_new)
+* lucas
+
