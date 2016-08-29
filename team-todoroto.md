@@ -1,8 +1,8 @@
 ## Nombre del Grupo:
-#      team-todoRoto
+#      TodoRoto
 
 ## Integrantes:
 ###    Valentín Cañete  vccarp@gmail.com
-###    Emanuel Lorenzo
+###    Emanuel Lorenzo  > emalorenzo2011@gmail.com
 ### 
 ### 
