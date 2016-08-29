@@ -1,1 +1,0 @@
-[entre](https://github.com/Valen14/ingSoft/wiki/_new)
