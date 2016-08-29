@@ -3,6 +3,6 @@
 
 ## Integrantes:
 ###    Valentín Cañete  vccarp@gmail.com
-###    Emanuel Lorenzo  > emalorenzo2011@gmail.com
+###    Emanuel Lorenzo  > emalorenzo2011@gmail.com <
 ### 
 ### 
