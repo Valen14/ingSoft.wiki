@@ -1,5 +1,5 @@
-## Nombre del Grupo:
-#      TodoRoto
+### Nombre del grupo:
+# **TodoRoto**
 
 ## Integrantes:
 ###    Valentín Cañete  vccarp@gmail.com
