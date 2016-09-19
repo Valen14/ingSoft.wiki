@@ -1,1 +1,0 @@
-"Tiempo de las reuniones presenciales o virtuales que vallamos realizando"
