@@ -1,1 +1,0 @@
-"Aca iremos actualizando el avance en el proyecto"
