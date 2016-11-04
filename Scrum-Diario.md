@@ -1,4 +1,4 @@
-# SCRUM DIARIO
+# SCRUM DIARIO 4/11/2016
 
 
 ## ¿En que trabajamos ayer?
