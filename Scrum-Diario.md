@@ -26,3 +26,34 @@ Hoy vamos a terminar con las vistas de gauchadas, el recuperar contraseña y cor
 
 ### ¿Que problemas impiden nuestro progreso?
 Siguen los problemas con las herramientas. 
+
+
+
+# SCRUM DIARIO 8/11/2016
+
+
+### ¿En que trabajamos ayer?
+ relaciones, barra de navegacion y restablecer contraseña
+
+### ¿En que vamos a trabajar hoy?
+terminar todos los detalles para presentar la DEMO1
+
+
+### ¿Que problemas impiden nuestro progreso?
+subir el sistema gauchada a heroku 
+
+
+# SCRUM DIARIO 15/11/2016
+
+
+### ¿En que trabajamos ayer?
+   validaciones en los formularios,traducciones de ingles al español de los mensajes de aviso y de alerta, eliminación de logros.
+
+### ¿En que vamos a trabajar hoy?
+solucionar lo de  comprar de puntos, ver el detalle de una gauchada, terminar lo de logros.  
+  
+### ¿Que problemas impiden nuestro progreso?
+
+falta de tiempo de los miembros del grupo para trabajar en el proyecto.
+
+
