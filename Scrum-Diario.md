@@ -1,3 +1,4 @@
+
 # SCRUM DIARIO 4/11/2016
 
 
@@ -58,7 +59,7 @@ falta de tiempo de los miembros del grupo para trabajar en el proyecto.
 
 IngSoft 2016
 
-###21/11/2016
+# SCRUM DIARIO 4/11/2016
 
 ###¿En que trabajamos ayer?
 
