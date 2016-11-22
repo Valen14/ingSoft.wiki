@@ -74,3 +74,16 @@ filtros de gauchada , formulario de compra de puntos
 
 problema con el lenguaje, inconveniente para reunir todo el equipo. 
 
+# SCRUM DIARIO 22/11/2016
+
+
+### ¿En que trabajamos ayer?
+trabajamos en filtros de una gauchada , formulario de compra de puntos
+
+### ¿En que vamos a trabajar hoy?
+
+realizar un comentario, responder un comentario, ver detalle de una gauchada y subir todo lo hecho a heroku. 
+
+### ¿Que problemas impiden nuestro progreso?
+problema con el lenguaje
+
