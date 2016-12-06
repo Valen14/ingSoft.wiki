@@ -92,11 +92,11 @@ problema con el lenguaje
 
 
 ### ¿En que trabajamos ayer?
-Trabajamos en las Correcciones de las historias de la demo 2 anterior.
+Trabajamos en las Correcciones de las historias de la demo 2.
 
 
 ### ¿En que vamos a trabajar hoy?
-Empezar con las historias de la demo 3
+Empezar con las historias de la demo 3.
 
 
 ### ¿Que problemas impiden nuestro progreso?
