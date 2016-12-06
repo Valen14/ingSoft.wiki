@@ -87,3 +87,33 @@ realizar un comentario, responder un comentario, ver detalle de una gauchada y s
 ### ¿Que problemas impiden nuestro progreso?
 problema con el lenguaje
 
+
+# SCRUM DIARIO 02/11/2016
+
+
+### ¿En que trabajamos ayer?
+Trabajamos en las Correcciones de las historias de la demo 2 anterior.
+
+
+### ¿En que vamos a trabajar hoy?
+Empezar con las historias de la demo 3
+
+
+### ¿Que problemas impiden nuestro progreso?
+Abandono de un integrante del grupo. Inconvenientes para reunir el grupo.
+
+
+
+# SCRUM DIARIO 6/12/2016
+
+
+### ¿En que trabajamos ayer?
+Historias de la demo 3.
+
+
+### ¿En que vamos a trabajar hoy?
+Terminar las historias de la ultima demo y subirla a heroku.
+
+
+### ¿Que problemas impiden nuestro progreso?
+Inconvenientes para reunir el grupo.
